@@ -13,7 +13,7 @@ Username / handle reuse – search same handle on other sites; record all matche
 
 | Link/Name                                                                          | Comment                             | Type     |
 | ---------------------------------------------------------------------------------- | ----------------------------------- | -------- |
-| [UserSearch](http://usersearch.org/)                     | Cross-platform username search      | SaaS     |
+| [UserSearch](https://usersearch.com/)                     | Cross-platform username search      | SaaS     |
 | [Holehe](https://github.com/megadose/holehe) | Email-based site registration check | Software |
 | [osint.rocks](https://osint.rocks/)                        | Automated username search           | SaaS     |
 | [BreachDirectory](https://breachdirectory.org/)    | Breached username check             | SaaS     |
@@ -55,7 +55,7 @@ Reuse of elements – see if matches appear elsewhere
 | Link/Name                                                        | Comment                      | Type |
 | ---------------------------------------------------------------- | ---------------------------- | ---- |
 | [DorkSearch](https://dorksearch.com/) | Pattern-based Google dorking | SaaS |
-| [UserSearch](http://usersearch.org/)   | Keyword-based username scan  | SaaS |
+| [UserSearch](https://usersearch.com/)   | Keyword-based username scan  | SaaS |
   
 ### Visual overlaps
 match objects/backgrounds in photos, save side-by-side for reference  
@@ -163,8 +163,8 @@ run top 5 profile pics through reverse image search, log matches
 | [Subdomain Finder](https://subdomainfinder.c99.nl/)                                                        |                                           | SaaS          |
 | [That’s them](https://thatsthem.com/)                                                                              | Reverse lookup for employment cross-check | SaaS          |
 | [TinEye](https://tineye.com/)                                                                                         | External duplicate image detection        | SaaS          |
-| [UserSearch](http://usersearch.org/)                                                                               | Cross-platform username search            | SaaS          |
-| [UserSearch](http://usersearch.org/)                                                                               | Keyword-based username scan               | SaaS          |
+| [UserSearch](https://usersearch.com/)                                                                               | Cross-platform username search            | SaaS          |
+| [UserSearch](https://usersearch.com/)                                                                               | Keyword-based username scan               | SaaS          |
 | [VX Underground](https://vx-underground.org/)                                                                 | Malware Library                           | Tools         |
 | [Yandex](https://yandex.com/)                                                                                         | External reverse image search             | SaaS          |
 | [ZoomEye](https://www.zoomeye.ai/)                                                                                | Device mapping/finder                     | SaaS          |
